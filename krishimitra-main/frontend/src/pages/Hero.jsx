@@ -47,68 +47,85 @@ function Hero() {
                 </div>
             </div>
 
-            {/* How It Works Section */}
+            {/* What You Can Ask Section */}
             <div className="bg-white py-16">
                 <div className="max-w-4xl mx-auto px-8">
                     <div className="text-center mb-16">
-                        <h2 className="text-4xl font-bold text-gray-800 mb-4">How KrishiMitra Works</h2>
+                        <h2 className="text-4xl font-bold text-gray-800 mb-4">What Can You Ask?</h2>
                         <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-                            Our intelligent system guides you through every step of crop selection and farming decisions, all in your local language.
+                            KrishiMitra is your comprehensive agricultural knowledge base. Ask anything about farming, and get expert guidance instantly.
                         </p>
                     </div>
 
-                    <div className="grid md:grid-cols-4 gap-8">
-                        {/* Step 1 */}
-                        <div className="text-center">
+                    <div className="grid md:grid-cols-3 gap-8 mb-12">
+                        {/* Category 1 */}
+                        <div className="bg-green-50 rounded-xl p-6 border border-green-200 hover:shadow-lg transition-shadow">
                             <div className="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-6">
-                                <span className="text-2xl font-bold text-white">1</span>
+                                <span className="text-3xl">🌾</span>
                             </div>
-                            <h3 className="text-xl font-bold text-gray-800 mb-4">Input Soil Data</h3>
-                            <p className="text-gray-600 leading-relaxed">
-                                Enter your soil's nitrogen, phosphorus, potassium levels, pH, temperature, humidity, and rainfall data.
-                            </p>
+                            <h3 className="text-xl font-bold text-gray-800 mb-4 text-center">Crop Management</h3>
+                            <ul className="space-y-2 text-gray-600">
+                                <li>• Best crops for your region</li>
+                                <li>• Planting and harvesting times</li>
+                                <li>• Crop rotation strategies</li>
+                                <li>• Yield optimization tips</li>
+                            </ul>
                         </div>
 
-                        {/* Step 2 */}
-                        <div className="text-center">
+                        {/* Category 2 */}
+                        <div className="bg-blue-50 rounded-xl p-6 border border-blue-200 hover:shadow-lg transition-shadow">
                             <div className="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-6">
-                                <span className="text-2xl font-bold text-white">2</span>
+                                <span className="text-3xl">🐛</span>
                             </div>
-                            <h3 className="text-xl font-bold text-gray-800 mb-4">AI Crop Recommendation</h3>
-                            <p className="text-gray-600 leading-relaxed">
-                                Our advanced AI analyzes your data and recommends the top 3 most suitable crops for your soil conditions.
-                            </p>
+                            <h3 className="text-xl font-bold text-gray-800 mb-4 text-center">Pest & Disease Control</h3>
+                            <ul className="space-y-2 text-gray-600">
+                                <li>• Identify pest problems</li>
+                                <li>• Organic pest solutions</li>
+                                <li>• Disease prevention</li>
+                                <li>• Integrated pest management</li>
+                            </ul>
                         </div>
 
-                        {/* Step 3 */}
-                        <div className="text-center">
+                        {/* Category 3 */}
+                        <div className="bg-yellow-50 rounded-xl p-6 border border-yellow-200 hover:shadow-lg transition-shadow">
                             <div className="w-16 h-16 bg-yellow-600 rounded-full flex items-center justify-center mx-auto mb-6">
-                                <span className="text-2xl font-bold text-white">3</span>
+                                <span className="text-3xl">💧</span>
                             </div>
-                            <h3 className="text-xl font-bold text-gray-800 mb-4">Expert Chatbot Support</h3>
-                            <p className="text-gray-600 leading-relaxed">
-                                Get detailed farming guidance, pest control tips, and irrigation schedules through our intelligent chatbot.
-                            </p>
+                            <h3 className="text-xl font-bold text-gray-800 mb-4 text-center">Soil & Water</h3>
+                            <ul className="space-y-2 text-gray-600">
+                                <li>• Soil health improvement</li>
+                                <li>• Irrigation scheduling</li>
+                                <li>• Fertilizer recommendations</li>
+                                <li>• Water conservation</li>
+                            </ul>
                         </div>
+                    </div>
 
-                        {/* Step 4 */}
-                        <div className="text-center">
-                            <div className="w-16 h-16 bg-purple-600 rounded-full flex items-center justify-center mx-auto mb-6">
-                                <span className="text-2xl font-bold text-white">4</span>
+                    {/* Example Questions */}
+                    <div className="bg-gradient-to-r from-green-100 to-green-50 rounded-2xl p-8 border border-green-200">
+                        <h3 className="text-2xl font-bold text-gray-800 mb-6 text-center">Popular Questions</h3>
+                        <div className="grid md:grid-cols-2 gap-4">
+                            <div className="bg-white rounded-lg p-4 shadow-sm border border-gray-200">
+                                <p className="text-gray-700">"What is the best time to plant rice in monsoon season?"</p>
                             </div>
-                            <h3 className="text-xl font-bold text-gray-800 mb-4">Local Language Support</h3>
-                            <p className="text-gray-600 leading-relaxed">
-                                All recommendations and guidance are provided in your local language for better understanding and implementation.
-                            </p>
+                            <div className="bg-white rounded-lg p-4 shadow-sm border border-gray-200">
+                                <p className="text-gray-700">"How do I control aphids on my tomato plants organically?"</p>
+                            </div>
+                            <div className="bg-white rounded-lg p-4 shadow-sm border border-gray-200">
+                                <p className="text-gray-700">"What are the signs of nitrogen deficiency in crops?"</p>
+                            </div>
+                            <div className="bg-white rounded-lg p-4 shadow-sm border border-gray-200">
+                                <p className="text-gray-700">"How much water does wheat need during different growth stages?"</p>
+                            </div>
                         </div>
                     </div>
 
                     <div className="text-center mt-12">
                         <p className="text-lg text-gray-600 mb-6">
-                            From soil analysis to harvest success - KrishiMitra is your complete agricultural companion that understands your local farming needs.
+                            From seed to harvest - get expert answers to all your agricultural questions in real-time.
                         </p>
-                        <button className="bg-green-600 hover:bg-green-700 text-white px-8 py-4 rounded-lg font-semibold text-lg transition-colors duration-200 shadow-lg" onClick={() => navigate('/home')}>
-                            Start Your Journey
+                        <button className="bg-green-600 hover:bg-green-700 text-white px-8 py-4 rounded-lg font-semibold text-lg transition-colors duration-200 shadow-lg" onClick={() => navigate('/chatbot')}>
+                            Start Asking Questions
                         </button>
                     </div>
                 </div>

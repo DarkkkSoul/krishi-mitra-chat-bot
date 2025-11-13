@@ -1,7 +1,6 @@
 import React, { useContext, useEffect, useRef, useState } from 'react'
 import ReactMarkdown from "react-markdown";
 import { generateAnswer } from '../utils/APIcalls/generateAnswer.js';
-import { ProportionsContext } from '../utils/Contexts/ProportionsContext.jsx';
 
 function ChatBot() {
 
@@ -10,8 +9,6 @@ function ChatBot() {
     const [question, setQuestion] = useState("");
     const [answer, setAnswer] = useState("");
     const [generatingAnswer, setGeneratingAnswer] = useState(false);
-
-    const { recommendedCrop, nitrogen, phosphorus } = useContext(ProportionsContext);
 
     useEffect(() => {
         if (chatContainerRef.current) {
@@ -31,7 +28,7 @@ function ChatBot() {
             console.log('recommendedCrop', recommendedCrop);
 
             setQuestion('');
-            const aiResponse = await generateAnswer(currentQuestion, recommendedCrop, nitrogen, phosphorus);
+            const aiResponse = await generateAnswer(currentQuestion);
 
             setAnswer(aiResponse);
             setChatHistory(prev => [...prev, { type: 'answer', content: aiResponse }]);

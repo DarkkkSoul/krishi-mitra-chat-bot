@@ -10,8 +10,6 @@ function App() {
   return (
     <Routes>
       <Route path="/" element={<Hero />} />
-      <Route path="/home" element={<HomePage />} />
-      <Route path="/result" element={<Result />} />
       <Route path="/chatbot" element={<ChatBot />} />
     </Routes>
   );
